@@ -1,0 +1,25 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "sizes": {
+    "train": 9241,
+    "dev": 500,
+    "test": 1221
+  },
+  "majority_baseline": 0.20556920556920558,
+  "zero_shot_acc": 0.542997542997543,
+  "zero_shot_acc_shuffled": 0.5266175266175266,
+  "pred_dist": {
+    "A": 183,
+    "B": 399,
+    "C": 254,
+    "D": 229,
+    "E": 156
+  },
+  "gold_dist": {
+    "A": 0.196,
+    "B": 0.209,
+    "C": 0.197,
+    "D": 0.206,
+    "E": 0.192
+  }
+}

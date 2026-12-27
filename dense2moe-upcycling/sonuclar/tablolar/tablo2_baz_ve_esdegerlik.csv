@@ -1,0 +1,8 @@
+Model / ölçüm;Test doğruluğu (%)
+Rastgele tahmin;20,00
+Çoğunluk sınıfı;20,56
+Dense zero-shot;54,30
+Dense zero-shot, şıklar karıştırılmış;52,66
+Dense zero-shot (fp32);54,30
+MoE, dönüşüm sonrası eğitimsiz (fp32);54,30
+Dönüşümle değişen tahmin sayısı;0 / 1221

@@ -1,0 +1,6 @@
+Ayar;Dense;MoE;Fark MoE−Dense (puan);Seed bazında b/c, p;Birleşik b/c;Birleşik p;Sonuç
+CSQA, LoRA;dense_r16_ep2;moe_e4k2_aux0.01_r16_ep2;-0,27;"s0: 44/44, p=0,915; s1: 53/57, p=0,775; s2: 51/37, p=0,166";148/138;0,595;Anlamlı fark yok
+CSQA, LoRA;dense_r16_ep2;moe_e4k2_aux0.1_r16_ep2;+0,38;"s0: 39/45, p=0,585; s1: 40/58, p=0,086; s2: 59/49, p=0,386";138/152;0,445;Anlamlı fark yok
+CSQA, eşit eğitilen param.;dense_r64_ep2;moe_e4k2_aux0.01_r16_ep2;+1,31;"s0: 79/111, p=0,025; s1: 85/97, p=0,415; s2: 85/89, p=0,820";249/297;0,044;MoE anlamlı iyi
+CSQA, tam eğitim;dense_full_lr1e-05_ep2;moe_e4k2_aux0.1_full_lr1e-05_ep2;-2,27;"s0: 177/100, p=0,000; s1: 84/84, p=0,939; s2: 97/91, p=0,715";358/275;0,001;Dense anlamlı iyi
+Çok alanlı, LoRA;mix_dense_r16_ep2;mix_moe_e4k2_aux0.1_r16_ep2;-0,55;"s0: 184/175, p=0,673; s1: 199/155, p=0,022; s2: 201/186, p=0,477";584/516;0,043;Dense anlamlı iyi
